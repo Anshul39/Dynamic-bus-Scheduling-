@@ -1,0 +1,57 @@
+[
+  {
+    "route_id": "CTU_101",
+    "route_name": "Sector 17 ISBT to Panchkula ISBT",
+    "stops": ["Sector 17", "Sector 22", "Sector 35", "Sector 43", "Panchkula"],
+    "distance_km": 15,
+    "peak_hours": ["08:00-10:00", "17:00-19:00"],
+    "avg_passengers_peak": 120,
+    "avg_passengers_offpeak": 40,
+    "current_buses": 8,
+    "frequency_minutes": 15
+  },
+  {
+    "route_id": "CTU_102", 
+    "route_name": "Punjab University to Railway Station",
+    "stops": ["PU", "Sector 14", "Sector 22", "Sector 34", "Railway Station"],
+    "distance_km": 12,
+    "peak_hours": ["07:00-09:00", "14:00-16:00", "18:00-20:00"],
+    "avg_passengers_peak": 150,
+    "avg_passengers_offpeak": 50,
+    "current_buses": 10,
+    "frequency_minutes": 12
+  },
+  {
+    "route_id": "CTU_103",
+    "route_name": "Sector 43 to Mohali",
+    "stops": ["Sector 43", "Sector 44", "Sector 52", "Phase 7 Mohali", "Phase 10"],
+    "distance_km": 10,
+    "peak_hours": ["09:00-11:00", "16:00-18:00"],
+    "avg_passengers_peak": 90,
+    "avg_passengers_offpeak": 30,
+    "current_buses": 6,
+    "frequency_minutes": 20
+  },
+  {
+    "route_id": "CTU_104",
+    "route_name": "Manimajra to Sector 34",
+    "stops": ["Manimajra", "Sector 19", "Sector 26", "Sector 34"],
+    "distance_km": 8,
+    "peak_hours": ["08:30-10:30", "17:30-19:30"],
+    "avg_passengers_peak": 80,
+    "avg_passengers_offpeak": 25,
+    "current_buses": 5,
+    "frequency_minutes": 25
+  },
+  {
+    "route_id": "CTU_105",
+    "route_name": "Airport to Sector 17",
+    "stops": ["Airport", "Sector 31", "Sector 22", "Sector 17"],
+    "distance_km": 7,
+    "peak_hours": ["06:00-08:00", "19:00-21:00"],
+    "avg_passengers_peak": 60,
+    "avg_passengers_offpeak": 20,
+    "current_buses": 4,
+    "frequency_minutes": 30
+  }
+]

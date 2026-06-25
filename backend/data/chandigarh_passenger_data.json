@@ -1,0 +1,58 @@
+{
+  "sector_17": {
+    "weekday_peak": 450,
+    "weekday_offpeak": 150,
+    "weekend_peak": 300,
+    "weekend_offpeak": 200,
+    "peak_hours": ["08:00-10:00", "17:00-19:00"]
+  },
+  "sector_22": {
+    "weekday_peak": 600,
+    "weekday_offpeak": 200,
+    "weekend_peak": 400,
+    "weekend_offpeak": 250,
+    "peak_hours": ["08:30-10:30", "16:30-18:30"]
+  },
+  "sector_34": {
+    "weekday_peak": 550,
+    "weekday_offpeak": 180,
+    "weekend_peak": 350,
+    "weekend_offpeak": 220,
+    "peak_hours": ["09:00-11:00", "18:00-20:00"]
+  },
+  "railway_station": {
+    "weekday_peak": 700,
+    "weekday_offpeak": 250,
+    "weekend_peak": 500,
+    "weekend_offpeak": 350,
+    "peak_hours": ["07:00-21:00"]
+  },
+  "punjab_university": {
+    "weekday_peak": 400,
+    "weekday_offpeak": 100,
+    "weekend_peak": 200,
+    "weekend_offpeak": 150,
+    "peak_hours": ["08:00-16:00"]
+  },
+  "isbt_43": {
+    "weekday_peak": 800,
+    "weekday_offpeak": 300,
+    "weekend_peak": 600,
+    "weekend_offpeak": 400,
+    "peak_hours": ["06:00-22:00"]
+  },
+  "manimajra": {
+    "weekday_peak": 350,
+    "weekday_offpeak": 120,
+    "weekend_peak": 250,
+    "weekend_offpeak": 180,
+    "peak_hours": ["08:00-10:00", "18:00-20:00"]
+  },
+  "airport": {
+    "weekday_peak": 200,
+    "weekday_offpeak": 80,
+    "weekend_peak": 180,
+    "weekend_offpeak": 120,
+    "peak_hours": ["10:00-12:00", "20:00-22:00"]
+  }
+}
